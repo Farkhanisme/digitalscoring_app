@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@keyframes pulse-subtle {
+  0%,
+  100% {
+    background-color: #fef08a;
+  } /* yellow-200 */
+  50% {
+    background-color: #fde047;
+  } /* yellow-300 */
+}
+.animate-pulse-subtle {
+  animation: pulse-subtle 2s infinite;
+}
